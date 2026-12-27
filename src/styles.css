@@ -137,6 +137,9 @@ figcaption { font-size: 14px; color: var(--soft); padding-top: 10px; }
 .tools { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 24px; padding-block: 12px; }
 .tools li { color: var(--soft); line-height: 1.45; }
 .tools strong { display: block; color: var(--ink); font-size: clamp(24px, 2.4vw, 34px); font-stretch: 76%; font-weight: 740; }
+.class-pics { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.class-pics img:first-child, .class-pics figcaption { grid-column: 1 / -1; }
+.class-pics figcaption { padding-top: 0; }
 .projects li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 24px; padding: 22px 0; border-top: 1px solid var(--line); }
 .projects p { grid-row: 2; color: var(--soft); max-width: 36em; }
 .projects span { font-size: 15px; font-variant-numeric: tabular-nums; line-height: 28px; }
@@ -222,6 +225,7 @@ figcaption { font-size: 14px; color: var(--soft); padding-top: 10px; }
   .intro img { width: 132px; }
   .tools { grid-template-columns: 1fr 1fr; gap: 20px 16px; }
   .sites { grid-template-columns: 1fr; }
+  .class-pics { gap: 10px; }
   .events li { grid-template-columns: 78px minmax(0, 1fr); gap: 2px 12px; }
   .events time { font-size: 27px; }
   .events b { grid-column: 2; text-align: left; }

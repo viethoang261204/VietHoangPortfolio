@@ -152,8 +152,8 @@ export default function App() {
                   <figcaption>ENJOY AI Việt Nam 2026 tại Đà Nẵng. Ảnh: BTC / Hoa Học Trò</figcaption>
                 </figure>
                 <figure>
-                  <img src={img('thi-dau')} width="1400" height="933" loading="lazy" alt="Thí sinh bên sa bàn thi đấu robot" />
-                  <figcaption>Bên sa bàn thi đấu. Ảnh: BTC / Hoa Học Trò</figcaption>
+                  <img src={img('onespace-vinh-danh')} width="1286" height="965" loading="lazy" alt="Bằng vinh danh Nhân viên xuất sắc quý III năm 2026 của OneSpace, Nguyễn Minh Việt Hoàng, vai trò Academy" />
+                  <figcaption>Nhân viên xuất sắc quý III/2026 tại OneSpace.</figcaption>
                 </figure>
               </div>
             </div>
@@ -205,6 +205,12 @@ export default function App() {
                 <li><strong>Python Basic</strong>Lập trình Python cơ bản</li>
                 <li><strong>Web Dev</strong>Làm web với HTML, CSS</li>
               </ul>
+              <figure className="class-pics">
+                <img {...big('mindx-kem-hoc-vien', 1600, '(max-width: 900px) 100vw, 70vw')} width="2048" height="944" loading="lazy" alt="Giảng viên ngồi cạnh hướng dẫn học viên lập trình trên laptop tại MindX" />
+                <img {...big('mindx-lop-hoc', 1600, '(max-width: 900px) 50vw, 35vw')} width="2048" height="1536" loading="lazy" alt="Toàn cảnh một lớp lập trình tại MindX" />
+                <img {...big('mindx-hoc-vien', 1600, '(max-width: 900px) 50vw, 35vw')} width="2048" height="1536" loading="lazy" alt="Giảng viên chụp ảnh cùng hai học viên nhận quà tại quầy lễ tân MindX" />
+                <figcaption>Lớp lập trình và học viên tại MindX.</figcaption>
+              </figure>
               <p className="when">Giảng viên bán thời gian, từ 9/2024</p>
             </div>
           </article>
