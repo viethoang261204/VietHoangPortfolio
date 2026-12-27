@@ -57,3 +57,10 @@ export const sites = [
   { domain: 'thungxetudo.com', img: 'web-thungxetudo', note: 'Sàn tự đổ KEITH® WALKING FLOOR®' },
   { domain: 'santruot.com', img: 'web-santruot', note: 'Sàn tự đổ HALLCO® LIVE FLOOR®, Hòa Như Phúc' },
 ]
+
+export const certs = [
+  { name: 'Claude with the Anthropic API', by: 'Anthropic', img: 'cc-claude-api' },
+  { name: 'VEX GO Certification', by: 'VEX Robotics, 12/8/2026', img: 'cc-vex-go' },
+  { name: 'Technical Support Fundamentals', by: 'Google, Coursera, 14/8/2025', img: 'cc-google-support' },
+  { name: 'Data Analytics Essentials', by: 'Cisco Networking Academy, 18/10/2023', img: 'cc-cisco-data' },
+]

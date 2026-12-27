@@ -4,7 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
 import Lenis from 'lenis'
 import 'lenis/dist/lenis.css'
-import { EMAIL, GITHUB, education, events, now, sites, skills } from './data'
+import { EMAIL, GITHUB, certs, education, events, now, sites, skills } from './data'
 import Timeline from './Timeline'
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
@@ -293,8 +293,15 @@ export default function App() {
             ))}
           </ul>
           <ul className="certs">
-            <li><strong>VEX GO Certification</strong>12/8/2026</li>
-            <li><strong>Technical Support Fundamentals</strong>Google, 14/8/2025</li>
+            {certs.map((c) => (
+              <li key={c.img}>
+                <a href={img(c.img)} target="_blank" rel="noreferrer">
+                  <img src={img(c.img + '-640')} width="640" height="495" loading="lazy" alt={`Chứng chỉ ${c.name}`} />
+                  <strong>{c.name}</strong>
+                </a>
+                {c.by}
+              </li>
+            ))}
           </ul>
         </section>
       </main>
@@ -304,7 +311,7 @@ export default function App() {
         <div className="wrap">
           <h2>Cần người làm giáo trình, tổ chức giải hoặc viết phần mềm cho lớp học?</h2>
           <a className="mail" href={`mailto:${EMAIL}`}>{EMAIL}</a>
-          <p><Out href={GITHUB}>GitHub</Out><Out href="https://www.tiktok.com/@urmemeismine">TikTok</Out><span>Hà Nội, Việt Nam</span></p>
+          <p><Out href={GITHUB}>GitHub</Out><Out href="https://web.facebook.com/viethoangminhnguyen">Facebook</Out><span>Hà Nội, Việt Nam</span></p>
         </div>
       </footer>
     </div>
